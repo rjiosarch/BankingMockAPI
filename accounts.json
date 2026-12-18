@@ -1,0 +1,20 @@
+[
+  {
+    "id": "101",
+    "account_name": "Savings Account",
+    "balance": 50000,
+    "currency": "INR"
+  },
+  {
+    "id": "102",
+    "account_name": "Current Account",
+    "balance": 25000,
+    "currency": "INR"
+  },
+  {
+    "id": "103",
+    "account_name": "Salary Account",
+    "balance": 85000,
+    "currency": "INR"
+  }
+]
